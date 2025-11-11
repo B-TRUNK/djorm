@@ -1,0 +1,5 @@
+Working with Scripts : based on django-extensions
+-------------------------------------------------
+https://django-extensions.readthedocs.io/en/latest/runscript.html
+
+
