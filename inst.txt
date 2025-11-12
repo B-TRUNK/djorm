@@ -2,4 +2,4 @@ Working with Scripts : based on django-extensions
 -------------------------------------------------
 https://django-extensions.readthedocs.io/en/latest/runscript.html
 
-
+python manage.py runscript orm_script

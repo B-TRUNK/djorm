@@ -82,7 +82,7 @@ def run():
     #     datetime = timezone.now()
     # )
 
-    print(restaurant.sales.all())
+    #print(restaurant.sales.all())
 
     # 5 - Fetch or Create:
     # print(Rating.objects.get_or_create(
@@ -91,16 +91,21 @@ def run():
     #     rating = 4,
     # ))
 
-    rating, created = Rating.objects.get_or_create(
-        restaurant = restaurant,
-        user = user,
-        rating = 4,
-    )
+    # rating, created = Rating.objects.get_or_create(
+    #     restaurant = restaurant,
+    #     user = user,
+    #     rating = 4,
+    # )
 
     # Useful for new customer Register
-    if created:
-        # Send a Welcome Email
-        pass
+    # if created:
+    #     # Send a Welcome Email
+    #     pass
 
 
+    #Testing Validators
+    rating = Rating(user=user, restaurant=restaurant, rating=10)
+
+    rating.full_clean() #mandatory to run validators applies to models (without django form)
+    rating.save()
     print(connection.queries)
